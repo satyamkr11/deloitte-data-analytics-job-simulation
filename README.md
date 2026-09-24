@@ -1,77 +1,50 @@
-# Deloitte Data Analytics Job Simulation
+# 📈 Deloitte Data Analytics Job Simulation
 
-## Overview
+[![Tableau](https://img.shields.io/badge/Tableau-Dashboard-E97627?logo=tableau&logoColor=white)](https://www.tableau.com/)
+[![Excel](https://img.shields.io/badge/Microsoft-Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
+[![Deloitte](https://img.shields.io/badge/Deloitte-Forage%20Simulation-86BC25?logo=deloitte&logoColor=white)](https://www.deloitte.com/)
 
-This repository contains my solution to the Deloitte Data Analytics Virtual Experience Program by Deloitte on Forage.
+A portfolio repository containing solutions from the Deloitte Data Analytics Virtual Experience Program on Forage.
 
-The project demonstrates practical data analytics skills using Tableau and Microsoft Excel to analyze business data and present insights through interactive dashboards.
+The project demonstrates practical data-analysis, visualization, dashboard, and business-interpretation skills using Tableau and Microsoft Excel.
 
----
+## 🧩 Task 1 — Tableau Dashboard
 
-## Tools Used
+**Objective:** Analyse factory telemetry and identify downtime across factories and device types.
 
-- Tableau
-- Microsoft Excel
-- GitHub
-
----
-
-## Task 1 – Tableau Dashboard
-
-### Objective
-
-Analyze factory telemetry data and identify downtime across factories and device types.
-
-### Dashboard Preview
+**Work completed:**
+- Interactive Tableau dashboard
+- Calculated Unhealthy field
+- Factory-level downtime comparison
+- Device-level filtering and dashboard actions
 
 ![Tableau Dashboard](tableau-dashboard.png)
 
-### Key Insights
+## ⚖️ Task 2 — Equality Score Classification
 
-- Built an interactive dashboard using Tableau.
-- Created a calculated field (**Unhealthy**) to measure machine downtime.
-- Compared downtime across multiple factories.
-- Used dashboard actions to filter device-level downtime by selected factory.
+**Objective:** Classify employee equality scores into business categories.
 
----
+- **Fair:** −10 to +10
+- **Unfair:** −20 to <−10 and >10 to 20
+- **Highly Discriminative:** <−20 or >20
 
-## Task 2 – Equality Score Classification
+The completed Excel workbook is included in the repository.
 
-### Objective
+## 🧰 Tools
 
-Classify employee equality scores into business categories.
+Tableau · Microsoft Excel · GitHub
 
-### Categories
+## 📁 Repository Contents
 
-- **Fair** (−10 to +10)
-- **Unfair** (−20 to <−10 and >10 to 20)
-- **Highly Discriminative** (<−20 or >20)
+- tableau-dashboard.png — dashboard preview
+- Task 5 Equality Table Completed.xlsx — completed Excel task
+- deloitte certificate.pdf — certificate
 
-The completed Excel file is included in this repository.
+## 💼 Skills Demonstrated
 
----
+Data Analysis · Data Visualization · Dashboard Development · Business Intelligence · Excel · Tableau
 
-## Repository Contents
+## 👨‍💻 Author
 
-- `tableau-dashboard.png` – Tableau dashboard screenshot
-- `Task 5 Equality Table Completed.xlsx` – Completed Excel task
-- `deloitte certificate.pdf` – Certificate of completion
-
----
-
-## Skills Demonstrated
-
-- Data Analysis
-- Tableau
-- Microsoft Excel
-- Data Visualization
-- Dashboard Development
-- Business Intelligence
-
----
-
-## Author
-
-**Satyam Kumar Singh**
-
-B.Tech – Artificial Intelligence & Machine Learning
+**Satyam Kumar Singh**  
+B.Tech — Artificial Intelligence & Machine Learning
